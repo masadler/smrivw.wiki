@@ -153,4 +153,4 @@ Exposure and outcome effect sizes and standard errors of the IVs used in each MR
 | prb01 | rs144 |  A  |  G  | 0.014 | 0.0016 | 0.005 | 0.0018  |
 | prb01 | rs145 |  C  |  T  | 0.02    | 0.0016 | 0.006 | 0.0018 |
 
-**--min-snp** specifies the minimum number of IVs a probe should have for it to be saved in the .snps file. Default number is 5.
+**--min-snp** specifies the minimum number of IVs a probe should have for it to be saved in the .snps file. Default number is 3.
