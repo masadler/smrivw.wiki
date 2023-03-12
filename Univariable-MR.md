@@ -140,7 +140,7 @@ Note that in case/control studies, the log-ORs should be used for the **b** effe
 
 All the probe and SNP filters (e.g. **--extract-snp**, **--exclude-snp**, **--extract-probe**, **--exclude-probe**), _cis_-window range (**--cis-wind**) and tolerated allele frequency differences between datasets (**--diff-freq**, default equalling 0.2) as described in the [SMR software](https://cnsgenomics.com/software/smr/#SMR) can be applied.
 
-**--peqtl-smr** specifies the exposure p-value threshold to select IVs. The default value is 5.0e-8 which is commonly used to correct for multiple testing in GWAS studies. Since only the _cis_-region is considered to selected exposure-associated instruments a more lenient threshold (e.g. 1e-6) can be used.
+**--peqtl-smr** specifies the exposure p-value threshold to select IVs. The default value is 5.0e-8 which is commonly used to correct for multiple testing in GWAS studies. Since only the _cis_-region is considered to select exposure-associated instruments, a more lenient threshold (e.g. 1e-6) can be used.
 
 ## Extract effect sizes
 
